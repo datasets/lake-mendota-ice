@@ -145,7 +145,11 @@
         "marginLeft": 45,
         "x": {
           "tickFormat": "d",
-          "label": "Winter starting"
+          "label": "Winter starting",
+          "domain": [
+            1852,
+            2029
+          ]
         },
         "y": {
           "grid": true,
