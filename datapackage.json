@@ -160,20 +160,21 @@
             "type": "dot",
             "x": "start_year",
             "y": "ice_days",
-            "fill": "#93c5fd",
+            "fill": "#8b929d",
             "r": 2.5,
             "filter": [
               {
                 "field": "ice_days",
                 "notNull": true
               }
-            ]
+            ],
+            "stroke": "#8b929d"
           },
           {
             "type": "line",
             "x": "start_year",
             "y": "ice_days_10_winter_avg",
-            "stroke": "#1e3a8a",
+            "stroke": "#111827",
             "strokeWidth": 2.5,
             "tip": false,
             "filter": [
